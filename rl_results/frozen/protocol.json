@@ -1,0 +1,40 @@
+{
+  "symbol": "BTCUSDT",
+  "interval": "4h",
+  "snapshot_close_utc": "2026-11-24T04:00:00+00:00",
+  "prospective_first_fill_utc": "2026-11-25T00:00:00+00:00",
+  "initial_position": "cash",
+  "execution": "Next open to following open",
+  "one_way_cost_bp": 5.0,
+  "fee_bp": 4,
+  "slippage_bp": 1,
+  "as_of_last_open_utc": "2026-11-24T00:00:00+00:00",
+  "state_columns": [
+    "btc_r6",
+    "btc_r42",
+    "adx_14",
+    "body_pct",
+    "slope_180",
+    "vol_ratio_6_42",
+    "volume_trend_42",
+    "range_vol_42",
+    "trade_size_z42",
+    "illiquidity_z42",
+    "distance_red",
+    "distance_gray",
+    "distance_blue",
+    "regime_red",
+    "regime_gray",
+    "regime_blue",
+    "lasso_bp",
+    "lightgbm_bp",
+    "prior_position"
+  ],
+  "validation_depth": 2,
+  "strict_before_training_payoff": "2026-11-24T00:00:00+00:00",
+  "frozen_model_sha256": {
+    "lightgbm.txt": "d8c4692425deb763a6f068a06986ad94230ecc687ca32472eb569131088d839a",
+    "policy.json": "450a3770e48ea738df446bd7cec8eae266b7259a3efed06fde0a32e93d6206ad",
+    "signal_models.json": "8da9fee9bf629024798fb63172cc20259b8170fbb68409308c423948d640f11d"
+  }
+}

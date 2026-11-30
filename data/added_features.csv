@@ -1,0 +1,17 @@
+feature,definition
+range_vol_42,Parkinson volatility from high–low ranges over 42 bars
+range_position_42,Close within the trailing 42-bar high–low range
+return_q10_42,10th percentile of the last 42 BTC log returns
+return_q90_42,90th percentile of the last 42 BTC log returns
+up_share_42,Fraction of positive returns in the last 42 bars
+return_skew_42,Skewness of the last 42 returns
+return_kurt_42,Excess kurtosis of the last 42 returns
+return_acf1_42,Correlation of returns with the prior return over 42 pairs
+down_variance_share_42,Share of squared returns from negative bars over 42 bars
+vol_of_vol_42,Dispersion of six-bar volatility over 42 bars
+leverage_corr_42,Correlation of absolute returns with prior signed returns over 42 pairs
+trade_size_z42,Log mean trade size in USDT versus its prior 42-bar distribution
+volume_absret_corr42,42-bar correlation of log volume with absolute return
+flow_balance_42,Net aggressive buy volume divided by total volume over 42 bars
+illiquidity_z42,Standardized log price impact proxy from absolute return per USDT traded
+range_ratio_6_42,Mean log high–low range over 6 bars relative to 42 bars
